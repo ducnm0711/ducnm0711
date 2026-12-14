@@ -1,59 +1,45 @@
-# Hi, I am Duc Nguyen
+# Hi, I'm Duc Nguyen (Duke)
 
-**DevOps and Platform Engineer** based in Vietnam.
-Homelab is my hobby.
-I like to build small systems, learn in public, and meet people with the same interests.
+**Principal Platform Engineer** based in Hanoi, Vietnam.  
+I've spent 11+ years building reliable infrastructure, databases, and cloud-native platforms. Outside of work, my homelab is where I test ideas, break things, and learn from first principles.
 
 [GitHub](https://github.com/ducnm0711)
 
 ## Who I am
 
-I am a DevOps and Platform Engineer.
-I run a homelab for fun.
-I use it to test ideas, break things, and learn how systems work.
-I want to share my experience and make friends in the homelab community.
+I focus on Kubernetes, platform reliability, and self-hosted systems—mostly guided by the KISS principle. Whether it's a production banking platform or a home media server, I prefer simple, resilient designs over unnecessary complexity.
+
+I document my homelab in public to share what works (and what breaks) and connect with others in the self-hosting and SRE communities.
 
 ## What I explore
 
-- **Kubernetes**: k3d, Helm, Helmfile, and cluster add-ons.
-- **Observability**: Prometheus, Grafana, Loki, and OpenTelemetry.
-- **Data platforms**: PostgreSQL, Cassandra, and database operators.
-- **Automation**: Terraform, Ansible, Docker, and shell scripts.
-- **Self-hosting**: TrueNAS, Raspberry Pi, Tailscale, and Traefik.
-- **Security**: SOPS, AGE, OpenBao, and audit automation.
-
-## What I present
-
-I present short notes from my homelab.
-Topics include Kubernetes, observability, and self-hosting.
-
-- Talk: `Add title, event, year, and link`
-- Workshop: `Add title, event, year, and link`
-- Write-up: `Add title and link`
+- **Kubernetes & GitOps**: Amazon EKS, OpenShift, k3d, ArgoCD, Helm, Helmfile, and Kyverno.
+- **Observability**: Grafana LGTM stack and OpenTelemetry.
+- **Data platforms**: PostgreSQL (`PerconaPGCluster`), Apache Cassandra (`k8ssandra`), Kafka, and Redis.
+- **Security & Secrets**: OpenBao, HashiCorp Vault, SOPS, age, Authelia SSO, and Istio mTLS.
+- **Self-hosting & Networking**: TrueNAS SCALE, OpenWrt, Raspberry Pi, Tailscale, Traefik, and Pi-hole.
 
 ## Selected work
 
 | Project | What it shows |
 | :--- | :--- |
-| [homelab](https://github.com/ducnm0711/homelab) | My home lab with TrueNAS, Raspberry Pi, and local k3d labs. |
+| [homelab](https://github.com/ducnm0711/homelab) | Multi-node home infrastructure running TrueNAS SCALE, OpenWrt, Raspberry Pi, Tailscale, Traefik, Authelia, and local k3d labs. |
 
 ## Tools I use
 
-`Kubernetes` `Helm` `Terraform` `Docker` `Ansible` `Prometheus` `Grafana` `Loki` `PostgreSQL` `Cassandra` `Java` `Go` `Python` `Bash`
+`Kubernetes` `Terraform` `Docker` `Grafana` `PostgreSQL` `Cassandra` `Tailscale` `Go` `Python` `Bash`
 
 ## Homelab
 
-My homelab is a small home environment.
-It runs on TrueNAS and a Raspberry Pi.
-It uses Tailscale for access and Traefik for routing.
-The local labs use k3d, Helmfile, and SOPS.
-I share the setup to help other people start their own lab.
+My homelab is a 24/7, low-maintenance setup built for real daily use and local experimentation:
+
+- **Storage & Compute**: TrueNAS SCALE with ZFS pools running containerized services and a Jellyfin/`*arr` media stack.
+- **Edge & DNS**: OpenWrt gateway router and a Raspberry Pi running Pi-hole and `dnscrypt-proxy`.
+- **Access & Routing**: Zero-trust remote access via Tailscale, reverse proxying with Traefik, and SSO/2FA via Authelia.
+- **Local Labs**: Ephemeral k3d clusters managed with Helmfile, SOPS, and age for testing operators and observability pipelines.
 
 ## Connect
 
-I am happy to talk about homelab, Kubernetes, and self-hosting.
-Open an issue or send a message.
+Always happy to chat about homelabs, Kubernetes, self-hosting, or specialty coffee. Open an issue or reach out on GitHub.
 
 - GitHub: [@ducnm0711](https://github.com/ducnm0711)
-- LinkedIn: `Add link`
-- Email: `Add public email or remove this line`
